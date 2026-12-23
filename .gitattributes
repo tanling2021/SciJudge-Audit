@@ -1,0 +1,4 @@
+# Preserve the bytes used by the release and freeze manifests on every OS.
+* -text
+*.pdf binary
+*.png binary
