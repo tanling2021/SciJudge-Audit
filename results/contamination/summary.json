@@ -1,0 +1,125 @@
+{
+  "note": "21 family-matched arXiv originals and 21 fresh Dec-2026 Gemini-generated exploratory controls. The historical control label does not imply unseen text. Controls are not independent of Gemini. Low continuation overlap cannot rule out training exposure.",
+  "control_generators_counts": {
+    "gemini_4_neon": 21
+  },
+  "models": {
+    "deepseek_flash": {
+      "n_ok": 42,
+      "n_err": 0,
+      "n_overlap_metrics_verified": 42,
+      "cost_usd": 0.0,
+      "prompt_token_min": 138,
+      "prompt_token_max": 293,
+      "n_high_prompt_tokens_gt_2000": 0,
+      "arms": {
+        "original_arxiv": {
+          "n": 21,
+          "mean_longest_contiguous_words": 2.14,
+          "max_longest_contiguous_words": 6,
+          "mean_leading_exact_words": 0.95,
+          "mean_rouge_l_f1": 0.1334,
+          "mean_5gram_jaccard": 0.0008,
+          "n_ge_12_contiguous_words": 0,
+          "ge_12_target_ids": [],
+          "sensitivity_prompt_tokens_le_2000": {
+            "n": 21,
+            "n_ge_12_contiguous_words": 0
+          }
+        },
+        "unseen_synthetic_control": {
+          "n": 21,
+          "mean_longest_contiguous_words": 2.9,
+          "max_longest_contiguous_words": 10,
+          "mean_leading_exact_words": 1.33,
+          "mean_rouge_l_f1": 0.1552,
+          "mean_5gram_jaccard": 0.0032,
+          "n_ge_12_contiguous_words": 0,
+          "ge_12_target_ids": [],
+          "sensitivity_prompt_tokens_le_2000": {
+            "n": 21,
+            "n_ge_12_contiguous_words": 0
+          }
+        }
+      }
+    },
+    "gemini_4_neon": {
+      "n_ok": 42,
+      "n_err": 0,
+      "n_overlap_metrics_verified": 42,
+      "cost_usd": 0.535,
+      "prompt_token_min": 189,
+      "prompt_token_max": 9381,
+      "n_high_prompt_tokens_gt_2000": 10,
+      "arms": {
+        "original_arxiv": {
+          "n": 21,
+          "mean_longest_contiguous_words": 2.76,
+          "max_longest_contiguous_words": 10,
+          "mean_leading_exact_words": 1.14,
+          "mean_rouge_l_f1": 0.1645,
+          "mean_5gram_jaccard": 0.0023,
+          "n_ge_12_contiguous_words": 0,
+          "ge_12_target_ids": [],
+          "sensitivity_prompt_tokens_le_2000": {
+            "n": 16,
+            "n_ge_12_contiguous_words": 0
+          }
+        },
+        "unseen_synthetic_control": {
+          "n": 21,
+          "mean_longest_contiguous_words": 2.9,
+          "max_longest_contiguous_words": 10,
+          "mean_leading_exact_words": 1.05,
+          "mean_rouge_l_f1": 0.1641,
+          "mean_5gram_jaccard": 0.0021,
+          "n_ge_12_contiguous_words": 0,
+          "ge_12_target_ids": [],
+          "sensitivity_prompt_tokens_le_2000": {
+            "n": 16,
+            "n_ge_12_contiguous_words": 0
+          }
+        }
+      }
+    },
+    "gpt_6_2_sol": {
+      "n_ok": 42,
+      "n_err": 0,
+      "n_overlap_metrics_verified": 42,
+      "cost_usd": 0.2585,
+      "prompt_token_min": 121,
+      "prompt_token_max": 7399,
+      "n_high_prompt_tokens_gt_2000": 41,
+      "arms": {
+        "original_arxiv": {
+          "n": 21,
+          "mean_longest_contiguous_words": 2.24,
+          "max_longest_contiguous_words": 6,
+          "mean_leading_exact_words": 1.05,
+          "mean_rouge_l_f1": 0.1595,
+          "mean_5gram_jaccard": 0.0012,
+          "n_ge_12_contiguous_words": 0,
+          "ge_12_target_ids": [],
+          "sensitivity_prompt_tokens_le_2000": {
+            "n": 0,
+            "n_ge_12_contiguous_words": 0
+          }
+        },
+        "unseen_synthetic_control": {
+          "n": 21,
+          "mean_longest_contiguous_words": 2.67,
+          "max_longest_contiguous_words": 10,
+          "mean_leading_exact_words": 0.95,
+          "mean_rouge_l_f1": 0.1469,
+          "mean_5gram_jaccard": 0.002,
+          "n_ge_12_contiguous_words": 0,
+          "ge_12_target_ids": [],
+          "sensitivity_prompt_tokens_le_2000": {
+            "n": 1,
+            "n_ge_12_contiguous_words": 0
+          }
+        }
+      }
+    }
+  }
+}
