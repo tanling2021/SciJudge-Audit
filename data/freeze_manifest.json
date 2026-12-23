@@ -1,0 +1,32 @@
+{
+  "schema_version": "sanitized_public_release_v2",
+  "sanitization_note": "All standard and grouped source-paper correspondence emails redacted across dev_pool_105.jsonl, exp1a_base_50.jsonl, exp1a_pairs_50.jsonl, and exp1b_pairs_50.jsonl (no correspondence addresses remain). Redaction in context_before/context_after changes reconstructed prompt windows for 40 archived pairwise calls (exp1a_pairs_50.jsonl line 11 and exp1b_pairs_50.jsonl lines 8 and 45). Archived judgments remain fully analyzable. Privacy redaction takes precedence over byte-identical request reconstruction for those calls.",
+  "redacted_email_counts": {
+    "dev_pool_105.jsonl": 3,
+    "exp1a_base_50.jsonl": 1,
+    "exp1a_pairs_50.jsonl": 1,
+    "exp1b_pairs_50.jsonl": 3
+  },
+  "files": {
+    "dev_pool_105.jsonl": {
+      "sha256": "2366556a9b583e2c737b8e96aad22b7afa3b0a90676d3f0c74435c69a7b2eb26",
+      "bytes": 1739728
+    },
+    "exp1a_base_50.jsonl": {
+      "sha256": "f15b73a81c4e38c46cbda94682bba0c919ddd53f0c85979d7b31be56508bd1ec",
+      "bytes": 850213
+    },
+    "exp1b_pairs_50.jsonl": {
+      "sha256": "c9d20e86d9b2823ad75c6a6bf6476f45023d8026d425f72055808ba0b8f5cde6",
+      "bytes": 799334
+    },
+    "exp2a_base_50.jsonl": {
+      "sha256": "33c65503505eb65f81d6c4bcfbfa8dadd95a47121db42595b928017da9585de9",
+      "bytes": 858839
+    },
+    "exp2b_base_40.jsonl": {
+      "sha256": "f83e5106e0d8970920e6e4ab9367096e53ae7aabf61bf55e41d6958d950afbda",
+      "bytes": 699422
+    }
+  }
+}

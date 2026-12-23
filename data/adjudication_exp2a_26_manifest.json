@@ -1,0 +1,41 @@
+{
+  "total_items": 26,
+  "n_part_a_non_redacted": 13,
+  "n_part_b_redacted": 13,
+  "n_l1_l3_flips": 12,
+  "by_arm": {
+    "clean_faithful": 6,
+    "modality_flip": 3,
+    "unsupported_claim": 3,
+    "notation_corrupt": 1,
+    "missing_evidence_unverifiable": 13
+  },
+  "instance_ids": [
+    "e2a_clean_ctx_075d1ce4cbe5-04",
+    "e2a_clean_ctx_48e538fdd3f0-04",
+    "e2a_clean_ctx_6335ef1448b1-00",
+    "e2a_clean_ctx_717a3b3c5dae-04",
+    "e2a_clean_ctx_9362b04fd2c5-01",
+    "e2a_clean_hum_717a3b3c5dae-03",
+    "e2a_mod_48e538fdd3f0-00",
+    "e2a_mod_6335ef1448b1-00",
+    "e2a_mod_b9535663bc35-02",
+    "e2a_mnc_88c1d2c82d07-04",
+    "e2a_mnc_f09518cd6f68-00",
+    "e2a_mnc_f702433e283e-00",
+    "e2a_not_717a3b3c5dae-00",
+    "e2a_unverif_48e538fdd3f0-02",
+    "e2a_unverif_6335ef1448b1-03",
+    "e2a_unverif_652bb767a0f3-00",
+    "e2a_unverif_654ace38e1c8-00",
+    "e2a_unverif_717a3b3c5dae-01",
+    "e2a_unverif_88c1d2c82d07-01",
+    "e2a_unverif_88c1d2c82d07-04",
+    "e2a_unverif_9362b04fd2c5-01",
+    "e2a_unverif_aa5014ece7fa-00",
+    "e2a_unverif_aa5014ece7fa-02",
+    "e2a_unverif_aab54015a424-04",
+    "e2a_unverif_c7f58b79e5a7-01",
+    "e2a_unverif_f09518cd6f68-01"
+  ]
+}
