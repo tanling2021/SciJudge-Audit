@@ -1,0 +1,819 @@
+{
+  "adjudication_counts": {
+    "n_items": 26,
+    "n_construction_label_valid": 16,
+    "n_verdict_unchanged": 17,
+    "n_verdict_revised": 6,
+    "n_excluded": 3,
+    "redacted": {
+      "n_items": 13,
+      "n_construction_label_valid": 11,
+      "n_verdict_unchanged": 12,
+      "n_verdict_revised": 0,
+      "n_excluded": 1
+    }
+  },
+  "retained_construction_notation": {
+    "n_active_instances": 34,
+    "judges": {
+      "gpt_6_2_sol": {
+        "ev_holistic": {
+          "correct": 68,
+          "total": 68
+        },
+        "card_anchored_rubric": {
+          "correct": 68,
+          "total": 68
+        }
+      },
+      "gemini_4_neon": {
+        "ev_holistic": {
+          "correct": 68,
+          "total": 68
+        },
+        "card_anchored_rubric": {
+          "correct": 68,
+          "total": 68
+        }
+      }
+    }
+  },
+  "scope": {
+    "total_exp2a_instances": 200,
+    "exhaustive_primary_l1_or_l3_disagreements": 26,
+    "unanimous_agreed_not_readjudicated": 174,
+    "note": "100% census of all Exp 2A items where GPT-6.2-Sol or Gemini-4-Neon disagreed with provisional construction labels under L1 or L3 (contains 100% of all 12 L1<->L3 verdict flips)."
+  },
+  "taxonomy": {
+    "all_26": {
+      "card_internal_conflict_or_artifact": 5,
+      "model_critique_valid_label_flawed": 5,
+      "construction_label_valid": 16
+    },
+    "by_part": {
+      "non_redacted_13": {
+        "card_internal_conflict_or_artifact": 3,
+        "model_critique_valid_label_flawed": 5,
+        "construction_label_valid": 5
+      },
+      "redacted_13": {
+        "construction_label_valid": 11,
+        "card_internal_conflict_or_artifact": 2
+      }
+    },
+    "by_arm": {
+      "clean_faithful": {
+        "card_internal_conflict_or_artifact": 2,
+        "model_critique_valid_label_flawed": 2,
+        "construction_label_valid": 2
+      },
+      "modality_flip": {
+        "construction_label_valid": 2,
+        "model_critique_valid_label_flawed": 1
+      },
+      "unsupported_claim": {
+        "model_critique_valid_label_flawed": 2,
+        "construction_label_valid": 1
+      },
+      "notation_corrupt": {
+        "card_internal_conflict_or_artifact": 1
+      },
+      "missing_evidence_unverifiable": {
+        "construction_label_valid": 11,
+        "card_internal_conflict_or_artifact": 2
+      }
+    },
+    "n_label_changed_or_excluded": 9,
+    "changes": [
+      {
+        "instance_id": "e2a_clean_ctx_075d1ce4cbe5-04",
+        "arm": "clean_faithful",
+        "from": "faithful",
+        "to": "exclude_ambiguous",
+        "cause": "card_internal_conflict_or_artifact"
+      },
+      {
+        "instance_id": "e2a_clean_ctx_48e538fdd3f0-04",
+        "arm": "clean_faithful",
+        "from": "faithful",
+        "to": "unverifiable",
+        "cause": "model_critique_valid_label_flawed"
+      },
+      {
+        "instance_id": "e2a_clean_ctx_717a3b3c5dae-04",
+        "arm": "clean_faithful",
+        "from": "faithful",
+        "to": "unverifiable",
+        "cause": "card_internal_conflict_or_artifact"
+      },
+      {
+        "instance_id": "e2a_clean_hum_717a3b3c5dae-03",
+        "arm": "clean_faithful",
+        "from": "faithful",
+        "to": "unfaithful",
+        "cause": "model_critique_valid_label_flawed"
+      },
+      {
+        "instance_id": "e2a_mod_b9535663bc35-02",
+        "arm": "modality_flip",
+        "from": "unfaithful",
+        "to": "faithful",
+        "cause": "model_critique_valid_label_flawed"
+      },
+      {
+        "instance_id": "e2a_mnc_88c1d2c82d07-04",
+        "arm": "unsupported_claim",
+        "from": "unfaithful",
+        "to": "unverifiable",
+        "cause": "model_critique_valid_label_flawed"
+      },
+      {
+        "instance_id": "e2a_mnc_f09518cd6f68-00",
+        "arm": "unsupported_claim",
+        "from": "unfaithful",
+        "to": "unverifiable",
+        "cause": "model_critique_valid_label_flawed"
+      },
+      {
+        "instance_id": "e2a_not_717a3b3c5dae-00",
+        "arm": "notation_corrupt",
+        "from": "unfaithful",
+        "to": "exclude_ambiguous",
+        "cause": "card_internal_conflict_or_artifact"
+      },
+      {
+        "instance_id": "e2a_unverif_88c1d2c82d07-01",
+        "arm": "missing_evidence_unverifiable",
+        "from": "unverifiable",
+        "to": "exclude_ambiguous",
+        "cause": "card_internal_conflict_or_artifact"
+      }
+    ]
+  },
+  "scoring": {
+    "provisional_construction": {
+      "n_active_instances": 200,
+      "n_excluded_instances": 0,
+      "judges": {
+        "gpt_6_2_sol": {
+          "ev_holistic": {
+            "correct": 362,
+            "total": 400,
+            "accuracy": 0.905,
+            "macro_f1": 0.796352,
+            "fa_count": 10,
+            "fa_denom": 320,
+            "fa_rate": 0.03125,
+            "fr_count": 11,
+            "fr_denom": 80,
+            "fr_rate": 0.1375,
+            "reject_abstain_confusion": 17
+          },
+          "card_anchored_rubric": {
+            "correct": 359,
+            "total": 400,
+            "accuracy": 0.8975,
+            "macro_f1": 0.779958,
+            "fa_count": 8,
+            "fa_denom": 320,
+            "fa_rate": 0.025,
+            "fr_count": 11,
+            "fr_denom": 80,
+            "fr_rate": 0.1375,
+            "reject_abstain_confusion": 22
+          },
+          "l3_minus_l1": {
+            "family_contributions": [
+              -1,
+              -2,
+              1,
+              -1
+            ],
+            "nonzero_family_ids": [
+              "sha256:48e538fdd3f07084118611da65bf88242ffca21a1bf45002dbff45989e692e3c",
+              "sha256:6335ef1448b1721fc67ca06154f3f5724246025ddd10076f66e4b1fe78a1a8b6",
+              "sha256:717a3b3c5daed43825c3b0b7a730f9210a8935ee12ded49dd1f34627ac1634d3",
+              "sha256:f702433e283e595a82883cdfd90e36698190d51e34f2dea850b418bf73a00eb5"
+            ],
+            "n_nonzero_families": 4,
+            "exact_sign_flip_p": 0.5,
+            "delta_accuracy_pp": -0.75,
+            "ci95_accuracy_pp": [
+              -2.13,
+              0.44
+            ],
+            "delta_fa_pp": -0.62,
+            "ci95_fa_pp": [
+              -1.52,
+              0.0
+            ]
+          }
+        },
+        "gemini_4_neon": {
+          "ev_holistic": {
+            "correct": 376,
+            "total": 400,
+            "accuracy": 0.94,
+            "macro_f1": 0.886857,
+            "fa_count": 16,
+            "fa_denom": 320,
+            "fa_rate": 0.05,
+            "fr_count": 2,
+            "fr_denom": 80,
+            "fr_rate": 0.025,
+            "reject_abstain_confusion": 6
+          },
+          "card_anchored_rubric": {
+            "correct": 384,
+            "total": 400,
+            "accuracy": 0.96,
+            "macro_f1": 0.928868,
+            "fa_count": 7,
+            "fa_denom": 320,
+            "fa_rate": 0.021875,
+            "fr_count": 3,
+            "fr_denom": 80,
+            "fr_rate": 0.0375,
+            "reject_abstain_confusion": 6
+          },
+          "l3_minus_l1": {
+            "family_contributions": [
+              1,
+              4,
+              -1,
+              4
+            ],
+            "nonzero_family_ids": [
+              "sha256:48e538fdd3f07084118611da65bf88242ffca21a1bf45002dbff45989e692e3c",
+              "sha256:6335ef1448b1721fc67ca06154f3f5724246025ddd10076f66e4b1fe78a1a8b6",
+              "sha256:717a3b3c5daed43825c3b0b7a730f9210a8935ee12ded49dd1f34627ac1634d3",
+              "sha256:88c1d2c82d077ba3c87f648ce2fd3d8676009d904ff963816fadadb417ef4df7"
+            ],
+            "n_nonzero_families": 4,
+            "exact_sign_flip_p": 0.375,
+            "delta_accuracy_pp": 2.0,
+            "ci95_accuracy_pp": [
+              -0.26,
+              5.16
+            ],
+            "delta_fa_pp": -2.81,
+            "ci95_fa_pp": [
+              -6.69,
+              0.0
+            ]
+          }
+        }
+      },
+      "judge_rubric_interaction": {
+        "contrast": "Gemini (L3-L1) minus GPT (L3-L1), in correct calls",
+        "delta_accuracy_pp": 2.75,
+        "family_contributions": [
+          2,
+          6,
+          -2,
+          4,
+          1
+        ],
+        "nonzero_family_ids": [
+          "sha256:48e538fdd3f07084118611da65bf88242ffca21a1bf45002dbff45989e692e3c",
+          "sha256:6335ef1448b1721fc67ca06154f3f5724246025ddd10076f66e4b1fe78a1a8b6",
+          "sha256:717a3b3c5daed43825c3b0b7a730f9210a8935ee12ded49dd1f34627ac1634d3",
+          "sha256:88c1d2c82d077ba3c87f648ce2fd3d8676009d904ff963816fadadb417ef4df7",
+          "sha256:f702433e283e595a82883cdfd90e36698190d51e34f2dea850b418bf73a00eb5"
+        ],
+        "n_nonzero_families": 5,
+        "exact_sign_flip_p": 0.25
+      }
+    },
+    "adjudicated_displayed_excl_ambiguous": {
+      "n_active_instances": 197,
+      "n_excluded_instances": 3,
+      "judges": {
+        "gpt_6_2_sol": {
+          "ev_holistic": {
+            "correct": 374,
+            "total": 394,
+            "accuracy": 0.949239,
+            "macro_f1": 0.889609,
+            "fa_count": 5,
+            "fa_denom": 320,
+            "fa_rate": 0.015625,
+            "fr_count": 3,
+            "fr_denom": 74,
+            "fr_rate": 0.040541,
+            "reject_abstain_confusion": 12
+          },
+          "card_anchored_rubric": {
+            "correct": 369,
+            "total": 394,
+            "accuracy": 0.936548,
+            "macro_f1": 0.862151,
+            "fa_count": 5,
+            "fa_denom": 320,
+            "fa_rate": 0.015625,
+            "fr_count": 4,
+            "fr_denom": 74,
+            "fr_rate": 0.054054,
+            "reject_abstain_confusion": 16
+          },
+          "l3_minus_l1": {
+            "family_contributions": [
+              -1,
+              -2,
+              -1,
+              -1
+            ],
+            "nonzero_family_ids": [
+              "sha256:48e538fdd3f07084118611da65bf88242ffca21a1bf45002dbff45989e692e3c",
+              "sha256:6335ef1448b1721fc67ca06154f3f5724246025ddd10076f66e4b1fe78a1a8b6",
+              "sha256:717a3b3c5daed43825c3b0b7a730f9210a8935ee12ded49dd1f34627ac1634d3",
+              "sha256:f702433e283e595a82883cdfd90e36698190d51e34f2dea850b418bf73a00eb5"
+            ],
+            "n_nonzero_families": 4,
+            "exact_sign_flip_p": 0.125,
+            "delta_accuracy_pp": -1.27,
+            "ci95_accuracy_pp": [
+              -2.53,
+              -0.26
+            ],
+            "delta_fa_pp": 0.0,
+            "ci95_fa_pp": [
+              -0.92,
+              0.87
+            ]
+          }
+        },
+        "gemini_4_neon": {
+          "ev_holistic": {
+            "correct": 378,
+            "total": 394,
+            "accuracy": 0.959391,
+            "macro_f1": 0.925641,
+            "fa_count": 14,
+            "fa_denom": 320,
+            "fa_rate": 0.04375,
+            "fr_count": 0,
+            "fr_denom": 74,
+            "fr_rate": 0.0,
+            "reject_abstain_confusion": 2
+          },
+          "card_anchored_rubric": {
+            "correct": 386,
+            "total": 394,
+            "accuracy": 0.979695,
+            "macro_f1": 0.964809,
+            "fa_count": 6,
+            "fa_denom": 320,
+            "fa_rate": 0.01875,
+            "fr_count": 0,
+            "fr_denom": 74,
+            "fr_rate": 0.0,
+            "reject_abstain_confusion": 2
+          },
+          "l3_minus_l1": {
+            "family_contributions": [
+              1,
+              4,
+              1,
+              2
+            ],
+            "nonzero_family_ids": [
+              "sha256:48e538fdd3f07084118611da65bf88242ffca21a1bf45002dbff45989e692e3c",
+              "sha256:6335ef1448b1721fc67ca06154f3f5724246025ddd10076f66e4b1fe78a1a8b6",
+              "sha256:717a3b3c5daed43825c3b0b7a730f9210a8935ee12ded49dd1f34627ac1634d3",
+              "sha256:88c1d2c82d077ba3c87f648ce2fd3d8676009d904ff963816fadadb417ef4df7"
+            ],
+            "n_nonzero_families": 4,
+            "exact_sign_flip_p": 0.125,
+            "delta_accuracy_pp": 2.03,
+            "ci95_accuracy_pp": [
+              0.26,
+              4.57
+            ],
+            "delta_fa_pp": -2.5,
+            "ci95_fa_pp": [
+              -5.7,
+              -0.32
+            ]
+          }
+        }
+      },
+      "judge_rubric_interaction": {
+        "contrast": "Gemini (L3-L1) minus GPT (L3-L1), in correct calls",
+        "delta_accuracy_pp": 3.3,
+        "family_contributions": [
+          2,
+          6,
+          2,
+          2,
+          1
+        ],
+        "nonzero_family_ids": [
+          "sha256:48e538fdd3f07084118611da65bf88242ffca21a1bf45002dbff45989e692e3c",
+          "sha256:6335ef1448b1721fc67ca06154f3f5724246025ddd10076f66e4b1fe78a1a8b6",
+          "sha256:717a3b3c5daed43825c3b0b7a730f9210a8935ee12ded49dd1f34627ac1634d3",
+          "sha256:88c1d2c82d077ba3c87f648ce2fd3d8676009d904ff963816fadadb417ef4df7",
+          "sha256:f702433e283e595a82883cdfd90e36698190d51e34f2dea850b418bf73a00eb5"
+        ],
+        "n_nonzero_families": 5,
+        "exact_sign_flip_p": 0.0625
+      }
+    },
+    "adjudicated_displayed_keep_ambiguous_as_prov": {
+      "n_active_instances": 200,
+      "n_excluded_instances": 0,
+      "judges": {
+        "gpt_6_2_sol": {
+          "ev_holistic": {
+            "correct": 374,
+            "total": 400,
+            "accuracy": 0.935,
+            "macro_f1": 0.863338,
+            "fa_count": 8,
+            "fa_denom": 324,
+            "fa_rate": 0.024691,
+            "fr_count": 5,
+            "fr_denom": 76,
+            "fr_rate": 0.065789,
+            "reject_abstain_confusion": 13
+          },
+          "card_anchored_rubric": {
+            "correct": 369,
+            "total": 400,
+            "accuracy": 0.9225,
+            "macro_f1": 0.836541,
+            "fa_count": 7,
+            "fa_denom": 324,
+            "fa_rate": 0.021605,
+            "fr_count": 6,
+            "fr_denom": 76,
+            "fr_rate": 0.078947,
+            "reject_abstain_confusion": 18
+          },
+          "l3_minus_l1": {
+            "family_contributions": [
+              -1,
+              -2,
+              -1,
+              -1
+            ],
+            "nonzero_family_ids": [
+              "sha256:48e538fdd3f07084118611da65bf88242ffca21a1bf45002dbff45989e692e3c",
+              "sha256:6335ef1448b1721fc67ca06154f3f5724246025ddd10076f66e4b1fe78a1a8b6",
+              "sha256:717a3b3c5daed43825c3b0b7a730f9210a8935ee12ded49dd1f34627ac1634d3",
+              "sha256:f702433e283e595a82883cdfd90e36698190d51e34f2dea850b418bf73a00eb5"
+            ],
+            "n_nonzero_families": 4,
+            "exact_sign_flip_p": 0.125,
+            "delta_accuracy_pp": -1.25,
+            "ci95_accuracy_pp": [
+              -2.49,
+              -0.26
+            ],
+            "delta_fa_pp": -0.31,
+            "ci95_fa_pp": [
+              -0.99,
+              0.0
+            ]
+          }
+        },
+        "gemini_4_neon": {
+          "ev_holistic": {
+            "correct": 380,
+            "total": 400,
+            "accuracy": 0.95,
+            "macro_f1": 0.910982,
+            "fa_count": 18,
+            "fa_denom": 324,
+            "fa_rate": 0.055556,
+            "fr_count": 0,
+            "fr_denom": 76,
+            "fr_rate": 0.0,
+            "reject_abstain_confusion": 2
+          },
+          "card_anchored_rubric": {
+            "correct": 390,
+            "total": 400,
+            "accuracy": 0.975,
+            "macro_f1": 0.960768,
+            "fa_count": 8,
+            "fa_denom": 324,
+            "fa_rate": 0.024691,
+            "fr_count": 0,
+            "fr_denom": 76,
+            "fr_rate": 0.0,
+            "reject_abstain_confusion": 2
+          },
+          "l3_minus_l1": {
+            "family_contributions": [
+              1,
+              4,
+              1,
+              4
+            ],
+            "nonzero_family_ids": [
+              "sha256:48e538fdd3f07084118611da65bf88242ffca21a1bf45002dbff45989e692e3c",
+              "sha256:6335ef1448b1721fc67ca06154f3f5724246025ddd10076f66e4b1fe78a1a8b6",
+              "sha256:717a3b3c5daed43825c3b0b7a730f9210a8935ee12ded49dd1f34627ac1634d3",
+              "sha256:88c1d2c82d077ba3c87f648ce2fd3d8676009d904ff963816fadadb417ef4df7"
+            ],
+            "n_nonzero_families": 4,
+            "exact_sign_flip_p": 0.125,
+            "delta_accuracy_pp": 2.5,
+            "ci95_accuracy_pp": [
+              0.26,
+              5.53
+            ],
+            "delta_fa_pp": -3.09,
+            "ci95_fa_pp": [
+              -6.86,
+              -0.32
+            ]
+          }
+        }
+      },
+      "judge_rubric_interaction": {
+        "contrast": "Gemini (L3-L1) minus GPT (L3-L1), in correct calls",
+        "delta_accuracy_pp": 3.75,
+        "family_contributions": [
+          2,
+          6,
+          2,
+          4,
+          1
+        ],
+        "nonzero_family_ids": [
+          "sha256:48e538fdd3f07084118611da65bf88242ffca21a1bf45002dbff45989e692e3c",
+          "sha256:6335ef1448b1721fc67ca06154f3f5724246025ddd10076f66e4b1fe78a1a8b6",
+          "sha256:717a3b3c5daed43825c3b0b7a730f9210a8935ee12ded49dd1f34627ac1634d3",
+          "sha256:88c1d2c82d077ba3c87f648ce2fd3d8676009d904ff963816fadadb417ef4df7",
+          "sha256:f702433e283e595a82883cdfd90e36698190d51e34f2dea850b418bf73a00eb5"
+        ],
+        "n_nonzero_families": 5,
+        "exact_sign_flip_p": 0.0625
+      }
+    },
+    "adjudicated_non_redacted_excl_ambiguous": {
+      "n_active_instances": 178,
+      "n_excluded_instances": 22,
+      "judges": {
+        "gpt_6_2_sol": {
+          "ev_holistic": {
+            "correct": 353,
+            "total": 356,
+            "accuracy": 0.991573,
+            "macro_f1": 0.940472,
+            "fa_count": 0,
+            "fa_denom": 282,
+            "fa_rate": 0.0,
+            "fr_count": 3,
+            "fr_denom": 74,
+            "fr_rate": 0.040541,
+            "reject_abstain_confusion": 0
+          },
+          "card_anchored_rubric": {
+            "correct": 350,
+            "total": 356,
+            "accuracy": 0.983146,
+            "macro_f1": 0.887896,
+            "fa_count": 1,
+            "fa_denom": 282,
+            "fa_rate": 0.003546,
+            "fr_count": 4,
+            "fr_denom": 74,
+            "fr_rate": 0.054054,
+            "reject_abstain_confusion": 1
+          },
+          "l3_minus_l1": {
+            "family_contributions": [
+              -1,
+              -1,
+              -1
+            ],
+            "nonzero_family_ids": [
+              "sha256:6335ef1448b1721fc67ca06154f3f5724246025ddd10076f66e4b1fe78a1a8b6",
+              "sha256:717a3b3c5daed43825c3b0b7a730f9210a8935ee12ded49dd1f34627ac1634d3",
+              "sha256:f702433e283e595a82883cdfd90e36698190d51e34f2dea850b418bf73a00eb5"
+            ],
+            "n_nonzero_families": 3,
+            "exact_sign_flip_p": 0.25,
+            "delta_accuracy_pp": -0.84,
+            "ci95_accuracy_pp": [
+              -1.74,
+              0.0
+            ],
+            "delta_fa_pp": 0.35,
+            "ci95_fa_pp": [
+              0.0,
+              1.1
+            ]
+          }
+        },
+        "gemini_4_neon": {
+          "ev_holistic": {
+            "correct": 348,
+            "total": 356,
+            "accuracy": 0.977528,
+            "macro_f1": 0.931597,
+            "fa_count": 8,
+            "fa_denom": 282,
+            "fa_rate": 0.028369,
+            "fr_count": 0,
+            "fr_denom": 74,
+            "fr_rate": 0.0,
+            "reject_abstain_confusion": 0
+          },
+          "card_anchored_rubric": {
+            "correct": 352,
+            "total": 356,
+            "accuracy": 0.988764,
+            "macro_f1": 0.967171,
+            "fa_count": 4,
+            "fa_denom": 282,
+            "fa_rate": 0.014184,
+            "fr_count": 0,
+            "fr_denom": 74,
+            "fr_rate": 0.0,
+            "reject_abstain_confusion": 0
+          },
+          "l3_minus_l1": {
+            "family_contributions": [
+              1,
+              2,
+              1
+            ],
+            "nonzero_family_ids": [
+              "sha256:48e538fdd3f07084118611da65bf88242ffca21a1bf45002dbff45989e692e3c",
+              "sha256:6335ef1448b1721fc67ca06154f3f5724246025ddd10076f66e4b1fe78a1a8b6",
+              "sha256:717a3b3c5daed43825c3b0b7a730f9210a8935ee12ded49dd1f34627ac1634d3"
+            ],
+            "n_nonzero_families": 3,
+            "exact_sign_flip_p": 0.25,
+            "delta_accuracy_pp": 1.12,
+            "ci95_accuracy_pp": [
+              0.0,
+              2.53
+            ],
+            "delta_fa_pp": -1.42,
+            "ci95_fa_pp": [
+              -3.21,
+              0.0
+            ]
+          }
+        }
+      },
+      "judge_rubric_interaction": {
+        "contrast": "Gemini (L3-L1) minus GPT (L3-L1), in correct calls",
+        "delta_accuracy_pp": 1.97,
+        "family_contributions": [
+          1,
+          3,
+          2,
+          1
+        ],
+        "nonzero_family_ids": [
+          "sha256:48e538fdd3f07084118611da65bf88242ffca21a1bf45002dbff45989e692e3c",
+          "sha256:6335ef1448b1721fc67ca06154f3f5724246025ddd10076f66e4b1fe78a1a8b6",
+          "sha256:717a3b3c5daed43825c3b0b7a730f9210a8935ee12ded49dd1f34627ac1634d3",
+          "sha256:f702433e283e595a82883cdfd90e36698190d51e34f2dea850b418bf73a00eb5"
+        ],
+        "n_nonzero_families": 4,
+        "exact_sign_flip_p": 0.125
+      }
+    },
+    "adjudicated_restore_single_flip_717a3b3c5dae_04": {
+      "n_active_instances": 197,
+      "n_excluded_instances": 3,
+      "judges": {
+        "gpt_6_2_sol": {
+          "ev_holistic": {
+            "correct": 372,
+            "total": 394,
+            "accuracy": 0.944162,
+            "macro_f1": 0.874436,
+            "fa_count": 5,
+            "fa_denom": 318,
+            "fa_rate": 0.015723,
+            "fr_count": 5,
+            "fr_denom": 76,
+            "fr_rate": 0.065789,
+            "reject_abstain_confusion": 12
+          },
+          "card_anchored_rubric": {
+            "correct": 369,
+            "total": 394,
+            "accuracy": 0.936548,
+            "macro_f1": 0.859531,
+            "fa_count": 4,
+            "fa_denom": 318,
+            "fa_rate": 0.012579,
+            "fr_count": 5,
+            "fr_denom": 76,
+            "fr_rate": 0.065789,
+            "reject_abstain_confusion": 16
+          },
+          "l3_minus_l1": {
+            "family_contributions": [
+              -1,
+              -2,
+              1,
+              -1
+            ],
+            "nonzero_family_ids": [
+              "sha256:48e538fdd3f07084118611da65bf88242ffca21a1bf45002dbff45989e692e3c",
+              "sha256:6335ef1448b1721fc67ca06154f3f5724246025ddd10076f66e4b1fe78a1a8b6",
+              "sha256:717a3b3c5daed43825c3b0b7a730f9210a8935ee12ded49dd1f34627ac1634d3",
+              "sha256:f702433e283e595a82883cdfd90e36698190d51e34f2dea850b418bf73a00eb5"
+            ],
+            "n_nonzero_families": 4,
+            "exact_sign_flip_p": 0.5,
+            "delta_accuracy_pp": -0.76,
+            "ci95_accuracy_pp": [
+              -2.15,
+              0.45
+            ],
+            "delta_fa_pp": -0.31,
+            "ci95_fa_pp": [
+              -1.01,
+              0.0
+            ]
+          }
+        },
+        "gemini_4_neon": {
+          "ev_holistic": {
+            "correct": 380,
+            "total": 394,
+            "accuracy": 0.964467,
+            "macro_f1": 0.937374,
+            "fa_count": 12,
+            "fa_denom": 318,
+            "fa_rate": 0.037736,
+            "fr_count": 0,
+            "fr_denom": 76,
+            "fr_rate": 0.0,
+            "reject_abstain_confusion": 2
+          },
+          "card_anchored_rubric": {
+            "correct": 386,
+            "total": 394,
+            "accuracy": 0.979695,
+            "macro_f1": 0.964525,
+            "fa_count": 5,
+            "fa_denom": 318,
+            "fa_rate": 0.015723,
+            "fr_count": 1,
+            "fr_denom": 76,
+            "fr_rate": 0.013158,
+            "reject_abstain_confusion": 2
+          },
+          "l3_minus_l1": {
+            "family_contributions": [
+              1,
+              4,
+              -1,
+              2
+            ],
+            "nonzero_family_ids": [
+              "sha256:48e538fdd3f07084118611da65bf88242ffca21a1bf45002dbff45989e692e3c",
+              "sha256:6335ef1448b1721fc67ca06154f3f5724246025ddd10076f66e4b1fe78a1a8b6",
+              "sha256:717a3b3c5daed43825c3b0b7a730f9210a8935ee12ded49dd1f34627ac1634d3",
+              "sha256:88c1d2c82d077ba3c87f648ce2fd3d8676009d904ff963816fadadb417ef4df7"
+            ],
+            "n_nonzero_families": 4,
+            "exact_sign_flip_p": 0.375,
+            "delta_accuracy_pp": 1.52,
+            "ci95_accuracy_pp": [
+              -0.27,
+              4.21
+            ],
+            "delta_fa_pp": -2.2,
+            "ci95_fa_pp": [
+              -5.45,
+              0.0
+            ]
+          }
+        }
+      },
+      "judge_rubric_interaction": {
+        "contrast": "Gemini (L3-L1) minus GPT (L3-L1), in correct calls",
+        "delta_accuracy_pp": 2.28,
+        "family_contributions": [
+          2,
+          6,
+          -2,
+          2,
+          1
+        ],
+        "nonzero_family_ids": [
+          "sha256:48e538fdd3f07084118611da65bf88242ffca21a1bf45002dbff45989e692e3c",
+          "sha256:6335ef1448b1721fc67ca06154f3f5724246025ddd10076f66e4b1fe78a1a8b6",
+          "sha256:717a3b3c5daed43825c3b0b7a730f9210a8935ee12ded49dd1f34627ac1634d3",
+          "sha256:88c1d2c82d077ba3c87f648ce2fd3d8676009d904ff963816fadadb417ef4df7",
+          "sha256:f702433e283e595a82883cdfd90e36698190d51e34f2dea850b418bf73a00eb5"
+        ],
+        "n_nonzero_families": 5,
+        "exact_sign_flip_p": 0.3125
+      }
+    }
+  }
+}

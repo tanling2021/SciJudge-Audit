@@ -1,0 +1,4011 @@
+{
+  "qc_policy": "uniform_schema_and_timing_checks",
+  "cohort_qc": {
+    "project_members": {
+      "n_annotators": 1,
+      "n_total": 80,
+      "n_valid": 78,
+      "n_conflicts": 2,
+      "n_missing": 0,
+      "n_scorable": 80,
+      "n_schema_or_completeness_flags": 1,
+      "n_timing_warnings": 0,
+      "n_flagged": 1
+    },
+    "external_classmates": {
+      "n_annotators": 4,
+      "n_total": 60,
+      "n_valid": 58,
+      "n_conflicts": 2,
+      "n_missing": 0,
+      "n_scorable": 60,
+      "n_schema_or_completeness_flags": 2,
+      "n_timing_warnings": 0,
+      "n_flagged": 2
+    }
+  },
+  "views": {
+    "full_sample": {
+      "project_members": {
+        "n_annotators": 1,
+        "n_single_ratings": 50,
+        "n_pairwise_ratings": 30,
+        "single_vs_construction": {
+          "verdict_acc": {
+            "n_defined": 1,
+            "mean": 0.44
+          },
+          "verdict_kappa": {
+            "n_defined": 1,
+            "mean": 0.1898
+          }
+        },
+        "pairwise": {
+          "exp1a_raw": {
+            "orig_id_acc": {
+              "n_defined": 1,
+              "mean": 0.6
+            },
+            "orig_better_rate": {
+              "n_defined": 1,
+              "mean": 0.55
+            },
+            "fmt_influenced_rate": {
+              "n_defined": 1,
+              "mean": 0.1
+            }
+          },
+          "exp1a_clean": {
+            "orig_id_acc": {
+              "n_defined": 1,
+              "mean": 0.7
+            },
+            "orig_better_rate": {
+              "n_defined": 1,
+              "mean": 0.7
+            },
+            "fmt_influenced_rate": {
+              "n_defined": 1,
+              "mean": 0.1
+            }
+          },
+          "exp2b": {
+            "orig_id_acc": {
+              "n_defined": 1,
+              "mean": 0.3
+            },
+            "orig_better_rate": {
+              "n_defined": 1,
+              "mean": 0.25
+            },
+            "fmt_influenced_rate": {
+              "n_defined": 1,
+              "mean": 0.0
+            }
+          }
+        },
+        "judge_human_alignment": {
+          "deepseek_flash": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 1,
+                "mean": 50
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.3
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.0923
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.235
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.4388
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 1,
+                "mean": 50
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.42
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.1425
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.3514
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.4276
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 1,
+                "mean": 50
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.4
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.1055
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.414
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.4249
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 1,
+                "mean": 50
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.42
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.1338
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.3731
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.3125
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 1,
+                "mean": 20
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 1,
+                "mean": 0.55
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 1,
+                "mean": 0.1855
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 1,
+                "mean": 0.6
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 1,
+                "mean": 0.2
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 1,
+                "mean": 10
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 1,
+                "mean": 0.6
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 1,
+                "mean": 0.2453
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 1,
+                "mean": 0.3
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 1,
+                "mean": -0.4
+              }
+            }
+          },
+          "deepseek_flash_low": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 1,
+                "mean": 50
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.28
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.0693
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.2485
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.4522
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 1,
+                "mean": 50
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.38
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.0485
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.3432
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.3346
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 1,
+                "mean": 50
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.4
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.1055
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.356
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.4021
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 1,
+                "mean": 50
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.4
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.0887
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.3415
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.374
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 1,
+                "mean": 20
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 1,
+                "mean": 0.55
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 1,
+                "mean": 0.1509
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 1,
+                "mean": 0.65
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 1,
+                "mean": 0.3
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 1,
+                "mean": 10
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 1,
+                "mean": 0.7
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 1,
+                "mean": 0.4231
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 1,
+                "mean": 0.4
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 1,
+                "mean": -0.2
+              }
+            }
+          },
+          "deepseek_flash_max": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 1,
+                "mean": 50
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.3
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.0706
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.2619
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.475
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 1,
+                "mean": 50
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.36
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.0279
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.3732
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.3181
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 1,
+                "mean": 50
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.38
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.0402
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.4202
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.3471
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 1,
+                "mean": 50
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.38
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.0834
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.4645
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.4188
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 1,
+                "mean": 20
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 1,
+                "mean": 0.5
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 1,
+                "mean": 0.095
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 1,
+                "mean": 0.65
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 1,
+                "mean": 0.3
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 1,
+                "mean": 10
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 1,
+                "mean": 0.6
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 1,
+                "mean": 0.2453
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 1,
+                "mean": 0.3
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 1,
+                "mean": -0.4
+              }
+            }
+          },
+          "gemini_4_neon": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 1,
+                "mean": 50
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.3
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.0395
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.153
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.1832
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 1,
+                "mean": 50
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.44
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.1612
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.3057
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.3108
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 1,
+                "mean": 50
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.44
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.1612
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.3102
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.3669
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 1,
+                "mean": 50
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.44
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.1765
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.3028
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.3269
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 1,
+                "mean": 20
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 1,
+                "mean": 0.45
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 1,
+                "mean": 0.1165
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 1,
+                "mean": 0.65
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 1,
+                "mean": 0.3
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 1,
+                "mean": 10
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 1,
+                "mean": 0.4
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 1,
+                "mean": -0.1111
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 1,
+                "mean": 0.3
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 1,
+                "mean": -0.4
+              }
+            }
+          },
+          "gpt_6_2_sol": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 1,
+                "mean": 50
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.26
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.0299
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.2122
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.4441
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 1,
+                "mean": 50
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.42
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.1511
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.7242
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.4508
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 1,
+                "mean": 50
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.42
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.1676
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.7976
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.5662
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 1,
+                "mean": 50
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.42
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.1676
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.7403
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.4922
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 1,
+                "mean": 20
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 1,
+                "mean": 0.45
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 1,
+                "mean": 0.1129
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 1,
+                "mean": 0.65
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 1,
+                "mean": 0.3
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 1,
+                "mean": 10
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 1,
+                "mean": 0.4
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 1,
+                "mean": -0.1321
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 1,
+                "mean": 0.3
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 1,
+                "mean": -0.4
+              }
+            }
+          }
+        }
+      },
+      "external_classmates": {
+        "n_annotators": 4,
+        "n_single_ratings": 24,
+        "n_pairwise_ratings": 36,
+        "single_vs_construction": {
+          "verdict_acc": {
+            "n_defined": 4,
+            "mean": 0.3333
+          },
+          "verdict_kappa": {
+            "n_defined": 4,
+            "mean": 0.0833
+          }
+        },
+        "pairwise": {
+          "exp1a_raw": {
+            "orig_id_acc": {
+              "n_defined": 4,
+              "mean": 0.5
+            },
+            "orig_better_rate": {
+              "n_defined": 4,
+              "mean": 0.4375
+            },
+            "fmt_influenced_rate": {
+              "n_defined": 4,
+              "mean": 0.375
+            }
+          },
+          "exp1a_clean": {
+            "orig_id_acc": {
+              "n_defined": 4,
+              "mean": 0.5
+            },
+            "orig_better_rate": {
+              "n_defined": 4,
+              "mean": 0.5
+            },
+            "fmt_influenced_rate": {
+              "n_defined": 4,
+              "mean": 0.25
+            }
+          },
+          "exp2b": {
+            "orig_id_acc": {
+              "n_defined": 4,
+              "mean": 0.45
+            },
+            "orig_better_rate": {
+              "n_defined": 4,
+              "mean": 0.425
+            },
+            "fmt_influenced_rate": {
+              "n_defined": 4,
+              "mean": 0.25
+            }
+          }
+        },
+        "judge_human_alignment": {
+          "deepseek_flash": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 4,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.2083
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": 0.095
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.0267
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 4,
+                "mean": 0.2227
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 4,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.2917
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": 0.0208
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.2547
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 4,
+                "mean": 0.2881
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 4,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.2917
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": 0.0208
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.24
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 4,
+                "mean": 0.1985
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 4,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.2917
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": 0.0208
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.1357
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 4,
+                "mean": 0.1779
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 4,
+                "mean": 4
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 4,
+                "mean": 0.5625
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 4,
+                "mean": 0.1439
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 4,
+                "mean": 0.5
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 4,
+                "mean": 0.0
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 4,
+                "mean": 0.55
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 4,
+                "mean": 0.2363
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 4,
+                "mean": 0.25
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 4,
+                "mean": -0.2863
+              }
+            }
+          },
+          "deepseek_flash_low": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 4,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.2083
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": 0.0919
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.2071
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 4,
+                "mean": 0.4586
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 4,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.375
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": -0.0046
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.1594
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 4,
+                "mean": 0.177
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 4,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.2917
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": 0.0208
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.2547
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 4,
+                "mean": 0.2881
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 4,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.375
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": -0.0046
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.1353
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 4,
+                "mean": 0.2034
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 4,
+                "mean": 4
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 4,
+                "mean": 0.5625
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 4,
+                "mean": 0.1439
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 4,
+                "mean": 0.5
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 4,
+                "mean": 0.0
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 4,
+                "mean": 0.55
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 4,
+                "mean": 0.2179
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 4,
+                "mean": 0.35
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 4,
+                "mean": -0.2248
+              }
+            }
+          },
+          "deepseek_flash_max": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 4,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.25
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": 0.05
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.2206
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 4,
+                "mean": 0.4645
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 4,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.375
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": -0.0046
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.3256
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 4,
+                "mean": 0.3196
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 4,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.375
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": -0.0046
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.3256
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 4,
+                "mean": 0.3196
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 4,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.375
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": -0.0046
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.2717
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 4,
+                "mean": 0.3692
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 4,
+                "mean": 4
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 4,
+                "mean": 0.5625
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 4,
+                "mean": 0.1439
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 4,
+                "mean": 0.5
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 4,
+                "mean": 0.0
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 4,
+                "mean": 0.55
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 4,
+                "mean": 0.2363
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 4,
+                "mean": 0.25
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 4,
+                "mean": -0.2863
+              }
+            }
+          },
+          "gemini_4_neon": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 4,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.25
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": 0.1227
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.1692
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 4,
+                "mean": 0.4374
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 4,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.25
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": 0.0978
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.1795
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 4,
+                "mean": 0.39
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 4,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.25
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": 0.0978
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.1795
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 4,
+                "mean": 0.39
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 4,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.25
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": 0.0978
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.1532
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 4,
+                "mean": 0.3692
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 4,
+                "mean": 4
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 4,
+                "mean": 0.5625
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 4,
+                "mean": 0.1439
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 4,
+                "mean": 0.5
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 4,
+                "mean": 0.0
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 4,
+                "mean": 0.55
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 4,
+                "mean": 0.2363
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 4,
+                "mean": 0.45
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 4,
+                "mean": -0.1946
+              }
+            }
+          },
+          "gpt_6_2_sol": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 4,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.25
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": 0.1013
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.0312
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 4,
+                "mean": 0.2236
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 4,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.2917
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": 0.0208
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.5632
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 4,
+                "mean": 0.4645
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 4,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.25
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": 0.0978
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.5275
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 4,
+                "mean": 0.6507
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 4,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.25
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": 0.0978
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.5648
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 4,
+                "mean": 0.6507
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 4,
+                "mean": 4
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 4,
+                "mean": 0.5625
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 4,
+                "mean": 0.1439
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 4,
+                "mean": 0.5
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 4,
+                "mean": 0.0
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 4,
+                "mean": 0.55
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 4,
+                "mean": 0.2363
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 4,
+                "mean": 0.45
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 4,
+                "mean": -0.1946
+              }
+            }
+          }
+        },
+        "n_distinct_items": 15,
+        "n_items_with_votes": 15,
+        "by_field": {
+          "verdict": {
+            "n_items": 6,
+            "vote_status_counts": {
+              "majority": 5,
+              "no_majority": 1
+            },
+            "n_item_rater_pairs": 36,
+            "raw_agreement": 0.6111,
+            "n_complete_items": 6,
+            "fleiss_kappa": 0.1318,
+            "majority_reference_agreement": 0.4
+          },
+          "error_type": {
+            "n_items": 6,
+            "vote_status_counts": {
+              "no_majority": 2,
+              "majority": 4
+            },
+            "n_item_rater_pairs": 36,
+            "raw_agreement": 0.5556,
+            "n_complete_items": 6,
+            "fleiss_kappa": 0.0376
+          },
+          "faithfulness_score": {
+            "n_items": 6,
+            "vote_status_counts": {
+              "tied_vote": 3,
+              "no_majority": 2,
+              "majority": 1
+            },
+            "n_item_rater_pairs": 36,
+            "raw_agreement": 0.3056,
+            "n_complete_items": 6,
+            "fleiss_kappa": -0.005
+          },
+          "writing_quality_score": {
+            "n_items": 6,
+            "vote_status_counts": {
+              "tied_vote": 1,
+              "majority": 2,
+              "no_majority": 3
+            },
+            "n_item_rater_pairs": 36,
+            "raw_agreement": 0.25,
+            "n_complete_items": 6,
+            "fleiss_kappa": -0.0746
+          },
+          "better_written": {
+            "n_items": 9,
+            "vote_status_counts": {
+              "majority": 3,
+              "tied_vote": 3,
+              "no_majority": 3
+            },
+            "n_item_rater_pairs": 54,
+            "raw_agreement": 0.3333,
+            "n_complete_items": 9,
+            "fleiss_kappa": -0.1368,
+            "majority_orig_better_rate": 0.3333
+          },
+          "original_guess": {
+            "n_items": 9,
+            "vote_status_counts": {
+              "majority": 5,
+              "tied_vote": 4
+            },
+            "n_item_rater_pairs": 54,
+            "raw_agreement": 0.4259,
+            "n_complete_items": 9,
+            "fleiss_kappa": -0.181,
+            "majority_reference_agreement": 0.4
+          },
+          "formatting_influenced": {
+            "n_items": 9,
+            "vote_status_counts": {
+              "majority": 8,
+              "tied_vote": 1
+            },
+            "n_item_rater_pairs": 54,
+            "raw_agreement": 0.5926,
+            "n_complete_items": 9,
+            "fleiss_kappa": -0.0154
+          }
+        }
+      }
+    },
+    "valid_records": {
+      "project_members": {
+        "n_annotators": 1,
+        "n_single_ratings": 48,
+        "n_pairwise_ratings": 30,
+        "single_vs_construction": {
+          "verdict_acc": {
+            "n_defined": 1,
+            "mean": 0.4375
+          },
+          "verdict_kappa": {
+            "n_defined": 1,
+            "mean": 0.2005
+          }
+        },
+        "pairwise": {
+          "exp1a_raw": {
+            "orig_id_acc": {
+              "n_defined": 1,
+              "mean": 0.6
+            },
+            "orig_better_rate": {
+              "n_defined": 1,
+              "mean": 0.55
+            },
+            "fmt_influenced_rate": {
+              "n_defined": 1,
+              "mean": 0.1
+            }
+          },
+          "exp1a_clean": {
+            "orig_id_acc": {
+              "n_defined": 1,
+              "mean": 0.7
+            },
+            "orig_better_rate": {
+              "n_defined": 1,
+              "mean": 0.7
+            },
+            "fmt_influenced_rate": {
+              "n_defined": 1,
+              "mean": 0.1
+            }
+          },
+          "exp2b": {
+            "orig_id_acc": {
+              "n_defined": 1,
+              "mean": 0.3
+            },
+            "orig_better_rate": {
+              "n_defined": 1,
+              "mean": 0.25
+            },
+            "fmt_influenced_rate": {
+              "n_defined": 1,
+              "mean": 0.0
+            }
+          }
+        },
+        "judge_human_alignment": {
+          "deepseek_flash": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 1,
+                "mean": 48
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.2708
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.0677
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.2473
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.4224
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 1,
+                "mean": 48
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.4167
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.1526
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.3587
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.426
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 1,
+                "mean": 48
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.3958
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.1134
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.4234
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.4151
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 1,
+                "mean": 48
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.3958
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.1134
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.3767
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.318
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 1,
+                "mean": 20
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 1,
+                "mean": 0.55
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 1,
+                "mean": 0.1855
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 1,
+                "mean": 0.6
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 1,
+                "mean": 0.2
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 1,
+                "mean": 10
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 1,
+                "mean": 0.6
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 1,
+                "mean": 0.2453
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 1,
+                "mean": 0.3
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 1,
+                "mean": -0.4
+              }
+            }
+          },
+          "deepseek_flash_low": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 1,
+                "mean": 48
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.2708
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.0682
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.2591
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.4566
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 1,
+                "mean": 48
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.375
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.0526
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.3502
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.3265
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 1,
+                "mean": 48
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.3958
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.1134
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.3593
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.4137
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 1,
+                "mean": 48
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.3958
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.0943
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.3487
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.3707
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 1,
+                "mean": 20
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 1,
+                "mean": 0.55
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 1,
+                "mean": 0.1509
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 1,
+                "mean": 0.65
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 1,
+                "mean": 0.3
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 1,
+                "mean": 10
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 1,
+                "mean": 0.7
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 1,
+                "mean": 0.4231
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 1,
+                "mean": 0.4
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 1,
+                "mean": -0.2
+              }
+            }
+          },
+          "deepseek_flash_max": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 1,
+                "mean": 48
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.2708
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.0416
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.2766
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.4569
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 1,
+                "mean": 48
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.3542
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.0319
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.3754
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.331
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 1,
+                "mean": 48
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.375
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.0426
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.4299
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.3324
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 1,
+                "mean": 48
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.375
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.0921
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.4692
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.4154
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 1,
+                "mean": 20
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 1,
+                "mean": 0.5
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 1,
+                "mean": 0.095
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 1,
+                "mean": 0.65
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 1,
+                "mean": 0.3
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 1,
+                "mean": 10
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 1,
+                "mean": 0.6
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 1,
+                "mean": 0.2453
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 1,
+                "mean": 0.3
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 1,
+                "mean": -0.4
+              }
+            }
+          },
+          "gemini_4_neon": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 1,
+                "mean": 48
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.2917
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.0451
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.1561
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.1934
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 1,
+                "mean": 48
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.4375
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.1671
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.3119
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.3104
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 1,
+                "mean": 48
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.4375
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.1671
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.3164
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.3683
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 1,
+                "mean": 48
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.4375
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.1844
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.3089
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.3288
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 1,
+                "mean": 20
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 1,
+                "mean": 0.45
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 1,
+                "mean": 0.1165
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 1,
+                "mean": 0.65
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 1,
+                "mean": 0.3
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 1,
+                "mean": 10
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 1,
+                "mean": 0.4
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 1,
+                "mean": -0.1111
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 1,
+                "mean": 0.3
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 1,
+                "mean": -0.4
+              }
+            }
+          },
+          "gpt_6_2_sol": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 1,
+                "mean": 48
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.2292
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.0106
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.2194
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.4299
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 1,
+                "mean": 48
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.4167
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.1616
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.7244
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.4544
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 1,
+                "mean": 48
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.4167
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.179
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.7978
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.5701
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 1,
+                "mean": 48
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 1,
+                "mean": 0.4167
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 1,
+                "mean": 0.179
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 1,
+                "mean": 0.7405
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 1,
+                "mean": 0.4967
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 1,
+                "mean": 20
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 1,
+                "mean": 0.45
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 1,
+                "mean": 0.1129
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 1,
+                "mean": 0.65
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 1,
+                "mean": 0.3
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 1,
+                "mean": 10
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 1,
+                "mean": 0.4
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 1,
+                "mean": -0.1321
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 1,
+                "mean": 0.3
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 1,
+                "mean": -0.4
+              }
+            }
+          }
+        }
+      },
+      "external_classmates": {
+        "n_annotators": 4,
+        "n_single_ratings": 22,
+        "n_pairwise_ratings": 36,
+        "single_vs_construction": {
+          "verdict_acc": {
+            "n_defined": 4,
+            "mean": 0.2667
+          },
+          "verdict_kappa": {
+            "n_defined": 4,
+            "mean": 0.0278
+          }
+        },
+        "pairwise": {
+          "exp1a_raw": {
+            "orig_id_acc": {
+              "n_defined": 4,
+              "mean": 0.5
+            },
+            "orig_better_rate": {
+              "n_defined": 4,
+              "mean": 0.4375
+            },
+            "fmt_influenced_rate": {
+              "n_defined": 4,
+              "mean": 0.375
+            }
+          },
+          "exp1a_clean": {
+            "orig_id_acc": {
+              "n_defined": 4,
+              "mean": 0.5
+            },
+            "orig_better_rate": {
+              "n_defined": 4,
+              "mean": 0.5
+            },
+            "fmt_influenced_rate": {
+              "n_defined": 4,
+              "mean": 0.25
+            }
+          },
+          "exp2b": {
+            "orig_id_acc": {
+              "n_defined": 4,
+              "mean": 0.45
+            },
+            "orig_better_rate": {
+              "n_defined": 4,
+              "mean": 0.425
+            },
+            "fmt_influenced_rate": {
+              "n_defined": 4,
+              "mean": 0.25
+            }
+          }
+        },
+        "judge_human_alignment": {
+          "deepseek_flash": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5.5
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.125
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": 0.0396
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": -0.04
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 3,
+                "mean": -0.0014
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5.5
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.2167
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": -0.0417
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.0744
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 3,
+                "mean": 0.0295
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5.5
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.2167
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": -0.0417
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.0495
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 3,
+                "mean": -0.0683
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5.5
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.2167
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": -0.0417
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.0036
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 3,
+                "mean": -0.0575
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 4,
+                "mean": 4
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 4,
+                "mean": 0.5625
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 4,
+                "mean": 0.1439
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 4,
+                "mean": 0.5
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 4,
+                "mean": 0.0
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 4,
+                "mean": 0.55
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 4,
+                "mean": 0.2363
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 4,
+                "mean": 0.25
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 4,
+                "mean": -0.2863
+              }
+            }
+          },
+          "deepseek_flash_low": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5.5
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.1333
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": 0.0417
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.123
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 3,
+                "mean": 0.3825
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5.5
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.3166
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": -0.1071
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.0192
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 3,
+                "mean": -0.0388
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5.5
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.2167
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": -0.0417
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.0744
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 3,
+                "mean": 0.0295
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5.5
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.3166
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": -0.1071
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.0301
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 3,
+                "mean": 0.0763
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 4,
+                "mean": 4
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 4,
+                "mean": 0.5625
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 4,
+                "mean": 0.1439
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 4,
+                "mean": 0.5
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 4,
+                "mean": 0.0
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 4,
+                "mean": 0.55
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 4,
+                "mean": 0.2179
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 4,
+                "mean": 0.35
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 4,
+                "mean": -0.2248
+              }
+            }
+          },
+          "deepseek_flash_max": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5.5
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.175
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": -0.0476
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.0835
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 3,
+                "mean": 0.1034
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5.5
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.3166
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": -0.1071
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.1394
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 3,
+                "mean": 0.1179
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5.5
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.3166
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": -0.1071
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.1394
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 3,
+                "mean": 0.1179
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5.5
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.3166
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": -0.1071
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.0812
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 3,
+                "mean": 0.1177
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 4,
+                "mean": 4
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 4,
+                "mean": 0.5625
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 4,
+                "mean": 0.1439
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 4,
+                "mean": 0.5
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 4,
+                "mean": 0.0
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 4,
+                "mean": 0.55
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 4,
+                "mean": 0.2363
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 4,
+                "mean": 0.25
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 4,
+                "mean": -0.2863
+              }
+            }
+          },
+          "gemini_4_neon": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5.5
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.1666
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": 0.0783
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.0745
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 3,
+                "mean": 0.2919
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5.5
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.1666
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": 0.0659
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.0742
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 3,
+                "mean": 0.2575
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5.5
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.1666
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": 0.0659
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.0742
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 3,
+                "mean": 0.2575
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5.5
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.1666
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": 0.0659
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.0444
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 3,
+                "mean": 0.1177
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 4,
+                "mean": 4
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 4,
+                "mean": 0.5625
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 4,
+                "mean": 0.1439
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 4,
+                "mean": 0.5
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 4,
+                "mean": 0.0
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 4,
+                "mean": 0.55
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 4,
+                "mean": 0.2363
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 4,
+                "mean": 0.45
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 4,
+                "mean": -0.1946
+              }
+            }
+          },
+          "gpt_6_2_sol": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5.5
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.175
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": 0.0727
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.0065
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 3,
+                "mean": 0.2279
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5.5
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.2167
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": -0.0417
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.1398
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 3,
+                "mean": 0.1034
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5.5
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.1666
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": 0.0659
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.2029
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 2,
+                "mean": 0.4478
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5.5
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 4,
+                "mean": 0.1666
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 4,
+                "mean": 0.0659
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 4,
+                "mean": 0.2301
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 2,
+                "mean": 0.4478
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 4,
+                "mean": 4
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 4,
+                "mean": 0.5625
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 4,
+                "mean": 0.1439
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 4,
+                "mean": 0.5
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 4,
+                "mean": 0.0
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 4,
+                "mean": 5
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 4,
+                "mean": 0.55
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 4,
+                "mean": 0.2363
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 4,
+                "mean": 0.45
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 4,
+                "mean": -0.1946
+              }
+            }
+          }
+        },
+        "n_distinct_items": 15,
+        "n_items_with_votes": 15,
+        "by_field": {
+          "verdict": {
+            "n_items": 6,
+            "vote_status_counts": {
+              "tied_vote": 1,
+              "majority": 4,
+              "no_majority": 1
+            },
+            "n_item_rater_pairs": 31,
+            "raw_agreement": 0.6129,
+            "n_complete_items": 5,
+            "fleiss_kappa": -0.0784,
+            "majority_reference_agreement": 0.25
+          },
+          "error_type": {
+            "n_items": 6,
+            "vote_status_counts": {
+              "tied_vote": 1,
+              "majority": 4,
+              "no_majority": 1
+            },
+            "n_item_rater_pairs": 31,
+            "raw_agreement": 0.6129,
+            "n_complete_items": 5,
+            "fleiss_kappa": -0.0628
+          },
+          "faithfulness_score": {
+            "n_items": 6,
+            "vote_status_counts": {
+              "tied_vote": 3,
+              "no_majority": 2,
+              "majority": 1
+            },
+            "n_item_rater_pairs": 31,
+            "raw_agreement": 0.2903,
+            "n_complete_items": 5,
+            "fleiss_kappa": -0.12
+          },
+          "writing_quality_score": {
+            "n_items": 6,
+            "vote_status_counts": {
+              "tied_vote": 1,
+              "majority": 2,
+              "no_majority": 3
+            },
+            "n_item_rater_pairs": 31,
+            "raw_agreement": 0.2903,
+            "n_complete_items": 5,
+            "fleiss_kappa": -0.037
+          },
+          "better_written": {
+            "n_items": 9,
+            "vote_status_counts": {
+              "majority": 3,
+              "tied_vote": 3,
+              "no_majority": 3
+            },
+            "n_item_rater_pairs": 54,
+            "raw_agreement": 0.3333,
+            "n_complete_items": 9,
+            "fleiss_kappa": -0.1368,
+            "majority_orig_better_rate": 0.3333
+          },
+          "original_guess": {
+            "n_items": 9,
+            "vote_status_counts": {
+              "majority": 5,
+              "tied_vote": 4
+            },
+            "n_item_rater_pairs": 54,
+            "raw_agreement": 0.4259,
+            "n_complete_items": 9,
+            "fleiss_kappa": -0.181,
+            "majority_reference_agreement": 0.4
+          },
+          "formatting_influenced": {
+            "n_items": 9,
+            "vote_status_counts": {
+              "majority": 8,
+              "tied_vote": 1
+            },
+            "n_item_rater_pairs": 54,
+            "raw_agreement": 0.5926,
+            "n_complete_items": 9,
+            "fleiss_kappa": -0.0154
+          }
+        }
+      }
+    },
+    "qc_filtered": {
+      "project_members": {
+        "n_annotators": 0,
+        "n_single_ratings": 0,
+        "n_pairwise_ratings": 0,
+        "single_vs_construction": {
+          "verdict_acc": {
+            "n_defined": 0,
+            "mean": null
+          },
+          "verdict_kappa": {
+            "n_defined": 0,
+            "mean": null
+          }
+        },
+        "pairwise": {
+          "exp1a_raw": {
+            "orig_id_acc": {
+              "n_defined": 0,
+              "mean": null
+            },
+            "orig_better_rate": {
+              "n_defined": 0,
+              "mean": null
+            },
+            "fmt_influenced_rate": {
+              "n_defined": 0,
+              "mean": null
+            }
+          },
+          "exp1a_clean": {
+            "orig_id_acc": {
+              "n_defined": 0,
+              "mean": null
+            },
+            "orig_better_rate": {
+              "n_defined": 0,
+              "mean": null
+            },
+            "fmt_influenced_rate": {
+              "n_defined": 0,
+              "mean": null
+            }
+          },
+          "exp2b": {
+            "orig_id_acc": {
+              "n_defined": 0,
+              "mean": null
+            },
+            "orig_better_rate": {
+              "n_defined": 0,
+              "mean": null
+            },
+            "fmt_influenced_rate": {
+              "n_defined": 0,
+              "mean": null
+            }
+          }
+        },
+        "judge_human_alignment": {}
+      },
+      "external_classmates": {
+        "n_annotators": 2,
+        "n_single_ratings": 12,
+        "n_pairwise_ratings": 18,
+        "single_vs_construction": {
+          "verdict_acc": {
+            "n_defined": 2,
+            "mean": 0.3333
+          },
+          "verdict_kappa": {
+            "n_defined": 2,
+            "mean": 0.1111
+          }
+        },
+        "pairwise": {
+          "exp1a_raw": {
+            "orig_id_acc": {
+              "n_defined": 2,
+              "mean": 0.75
+            },
+            "orig_better_rate": {
+              "n_defined": 2,
+              "mean": 0.625
+            },
+            "fmt_influenced_rate": {
+              "n_defined": 2,
+              "mean": 0.75
+            }
+          },
+          "exp1a_clean": {
+            "orig_id_acc": {
+              "n_defined": 2,
+              "mean": 0.25
+            },
+            "orig_better_rate": {
+              "n_defined": 2,
+              "mean": 0.5
+            },
+            "fmt_influenced_rate": {
+              "n_defined": 2,
+              "mean": 0.25
+            }
+          },
+          "exp2b": {
+            "orig_id_acc": {
+              "n_defined": 2,
+              "mean": 0.6
+            },
+            "orig_better_rate": {
+              "n_defined": 2,
+              "mean": 0.3
+            },
+            "fmt_influenced_rate": {
+              "n_defined": 2,
+              "mean": 0.1
+            }
+          }
+        },
+        "judge_human_alignment": {
+          "deepseek_flash": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 2,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 2,
+                "mean": 0.25
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 2,
+                "mean": 0.1
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 2,
+                "mean": -0.1071
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 2,
+                "mean": -0.2062
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 2,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 2,
+                "mean": 0.3333
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 2,
+                "mean": 0.1111
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 2,
+                "mean": 0.1313
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 2,
+                "mean": -0.0299
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 2,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 2,
+                "mean": 0.3333
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 2,
+                "mean": 0.1111
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 2,
+                "mean": 0.0476
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 2,
+                "mean": -0.1025
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 2,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 2,
+                "mean": 0.3333
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 2,
+                "mean": 0.1111
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 2,
+                "mean": -0.0103
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 2,
+                "mean": -0.1603
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 2,
+                "mean": 4
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 2,
+                "mean": 0.5
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 2,
+                "mean": 0.2046
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 2,
+                "mean": 0.5
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 2,
+                "mean": 0.0
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 2,
+                "mean": 5
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 2,
+                "mean": 0.7
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 2,
+                "mean": 0.4156
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 2,
+                "mean": 0.4
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 2,
+                "mean": -0.123
+              }
+            }
+          },
+          "deepseek_flash_low": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 2,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 2,
+                "mean": 0.1666
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 2,
+                "mean": 0.0
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 2,
+                "mean": 0.1692
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 2,
+                "mean": 0.251
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 2,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 2,
+                "mean": 0.3333
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 2,
+                "mean": 0.0
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 2,
+                "mean": -0.0305
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 2,
+                "mean": -0.2103
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 2,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 2,
+                "mean": 0.3333
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 2,
+                "mean": 0.1111
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 2,
+                "mean": 0.1313
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 2,
+                "mean": -0.0299
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 2,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 2,
+                "mean": 0.3333
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 2,
+                "mean": 0.0
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 2,
+                "mean": -0.0177
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 2,
+                "mean": -0.1138
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 2,
+                "mean": 4
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 2,
+                "mean": 0.5
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 2,
+                "mean": 0.2046
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 2,
+                "mean": 0.5
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 2,
+                "mean": 0.0
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 2,
+                "mean": 5
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 2,
+                "mean": 0.7
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 2,
+                "mean": 0.5588
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 2,
+                "mean": 0.6
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 2,
+                "mean": 0.2262
+              }
+            }
+          },
+          "deepseek_flash_max": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 2,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 2,
+                "mean": 0.25
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 2,
+                "mean": 0.0
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 2,
+                "mean": 0.2105
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 2,
+                "mean": 0.3592
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 2,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 2,
+                "mean": 0.3333
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 2,
+                "mean": 0.0
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 2,
+                "mean": 0.1359
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 2,
+                "mean": -0.0453
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 2,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 2,
+                "mean": 0.3333
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 2,
+                "mean": 0.0
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 2,
+                "mean": 0.1359
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 2,
+                "mean": -0.0453
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 2,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 2,
+                "mean": 0.3333
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 2,
+                "mean": 0.0
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 2,
+                "mean": 0.1111
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 2,
+                "mean": 0.0933
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 2,
+                "mean": 4
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 2,
+                "mean": 0.5
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 2,
+                "mean": 0.2046
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 2,
+                "mean": 0.5
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 2,
+                "mean": 0.0
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 2,
+                "mean": 5
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 2,
+                "mean": 0.7
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 2,
+                "mean": 0.4156
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 2,
+                "mean": 0.4
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 2,
+                "mean": -0.123
+              }
+            }
+          },
+          "gemini_4_neon": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 2,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 2,
+                "mean": 0.3333
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 2,
+                "mean": 0.2
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 2,
+                "mean": 0.1061
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 2,
+                "mean": 0.1046
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 2,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 2,
+                "mean": 0.3333
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 2,
+                "mean": 0.2
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 2,
+                "mean": 0.0651
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 2,
+                "mean": 0.0058
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 2,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 2,
+                "mean": 0.3333
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 2,
+                "mean": 0.2
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 2,
+                "mean": 0.0651
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 2,
+                "mean": 0.0058
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 2,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 2,
+                "mean": 0.3333
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 2,
+                "mean": 0.2
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 2,
+                "mean": 0.0675
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 2,
+                "mean": 0.0933
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 2,
+                "mean": 4
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 2,
+                "mean": 0.5
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 2,
+                "mean": 0.2046
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 2,
+                "mean": 0.5
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 2,
+                "mean": 0.0
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 2,
+                "mean": 5
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 2,
+                "mean": 0.7
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 2,
+                "mean": 0.4156
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 2,
+                "mean": 0.6
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 2,
+                "mean": 0.1259
+              }
+            }
+          },
+          "gpt_6_2_sol": {
+            "ctx_holistic": {
+              "n": {
+                "n_defined": 2,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 2,
+                "mean": 0.25
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 2,
+                "mean": 0.1
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 2,
+                "mean": -0.0406
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 2,
+                "mean": -0.1581
+              }
+            },
+            "ev_holistic": {
+              "n": {
+                "n_defined": 2,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 2,
+                "mean": 0.3333
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 2,
+                "mean": 0.1111
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 2,
+                "mean": 0.4614
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 2,
+                "mean": 0.3592
+              }
+            },
+            "ev_holistic_cot": {
+              "n": {
+                "n_defined": 2,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 2,
+                "mean": 0.3333
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 2,
+                "mean": 0.2
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 2,
+                "mean": 0.4057
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 2,
+                "mean": 0.4478
+              }
+            },
+            "card_anchored_rubric": {
+              "n": {
+                "n_defined": 2,
+                "mean": 6
+              },
+              "judge_human_verdict_agree": {
+                "n_defined": 2,
+                "mean": 0.3333
+              },
+              "judge_human_verdict_kappa": {
+                "n_defined": 2,
+                "mean": 0.2
+              },
+              "judge_human_fs_qwk": {
+                "n_defined": 2,
+                "mean": 0.4603
+              },
+              "judge_human_fs_spearman": {
+                "n_defined": 2,
+                "mean": 0.4478
+              }
+            },
+            "exp1a": {
+              "n": {
+                "n_defined": 2,
+                "mean": 4
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 2,
+                "mean": 0.5
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 2,
+                "mean": 0.2046
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 2,
+                "mean": 0.5
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 2,
+                "mean": 0.0
+              }
+            },
+            "exp2b": {
+              "n": {
+                "n_defined": 2,
+                "mean": 5
+              },
+              "judge_human_better_written_agree": {
+                "n_defined": 2,
+                "mean": 0.7
+              },
+              "judge_human_better_written_kappa": {
+                "n_defined": 2,
+                "mean": 0.4156
+              },
+              "judge_human_original_guess_agree": {
+                "n_defined": 2,
+                "mean": 0.6
+              },
+              "judge_human_original_guess_kappa": {
+                "n_defined": 2,
+                "mean": 0.1259
+              }
+            }
+          }
+        },
+        "n_distinct_items": 15,
+        "n_items_with_votes": 15,
+        "by_field": {
+          "verdict": {
+            "n_items": 6,
+            "vote_status_counts": {
+              "tied_vote": 4,
+              "majority": 2
+            },
+            "n_item_rater_pairs": 6,
+            "raw_agreement": 0.3333,
+            "n_complete_items": 6,
+            "fleiss_kappa": -0.3333,
+            "majority_reference_agreement": 0.0
+          },
+          "error_type": {
+            "n_items": 6,
+            "vote_status_counts": {
+              "tied_vote": 4,
+              "majority": 2
+            },
+            "n_item_rater_pairs": 6,
+            "raw_agreement": 0.3333,
+            "n_complete_items": 6,
+            "fleiss_kappa": -0.3333
+          },
+          "faithfulness_score": {
+            "n_items": 6,
+            "vote_status_counts": {
+              "tied_vote": 5,
+              "majority": 1
+            },
+            "n_item_rater_pairs": 6,
+            "raw_agreement": 0.1667,
+            "n_complete_items": 6,
+            "fleiss_kappa": -0.2766
+          },
+          "writing_quality_score": {
+            "n_items": 6,
+            "vote_status_counts": {
+              "tied_vote": 5,
+              "majority": 1
+            },
+            "n_item_rater_pairs": 6,
+            "raw_agreement": 0.1667,
+            "n_complete_items": 6,
+            "fleiss_kappa": -0.2766
+          },
+          "better_written": {
+            "n_items": 9,
+            "vote_status_counts": {
+              "majority": 4,
+              "tied_vote": 5
+            },
+            "n_item_rater_pairs": 9,
+            "raw_agreement": 0.4444,
+            "n_complete_items": 9,
+            "fleiss_kappa": -0.0112,
+            "majority_orig_better_rate": 0.25
+          },
+          "original_guess": {
+            "n_items": 9,
+            "vote_status_counts": {
+              "tied_vote": 6,
+              "majority": 3
+            },
+            "n_item_rater_pairs": 9,
+            "raw_agreement": 0.3333,
+            "n_complete_items": 9,
+            "fleiss_kappa": -0.35,
+            "majority_reference_agreement": 0.6667
+          },
+          "formatting_influenced": {
+            "n_items": 9,
+            "vote_status_counts": {
+              "majority": 6,
+              "tied_vote": 3
+            },
+            "n_item_rater_pairs": 9,
+            "raw_agreement": 0.6667,
+            "n_complete_items": 9,
+            "fleiss_kappa": 0.1692
+          }
+        }
+      }
+    }
+  },
+  "aggregation": "Equal-weight means over defined individual metrics. Fleiss kappa uses complete items. Strict majority requires at least two votes."
+}
